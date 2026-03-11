@@ -1,0 +1,69 @@
+# === Java / Maven ===
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Keep Maven wrapper in repo (DO NOT ignore)
+#mvn wrapper files should be tracked:
+# mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.jar, .mvn/wrapper/maven-wrapper.properties
+
+# === Spring config ===
+application.yml
+application-*.yml
+!src/main/resources/application-example.yml
+
+# === Frontend (Vite/React) ===
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.parcel-cache/
+.turbo/
+*.tsbuildinfo
+
+# === IDEs ===
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings
+.springBeans
+.sts4-cache
+.apt_generated
+.factorypath
+
+# === NetBeans (if any) ===
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+
+# === Logs ===
+logs/
+*.log
+
+# === Env files (keep only examples) ===
+.env
+.env.*
+!.env.example
+
+# === Misc data you shouldn’t version ===
+minio-data/
+uploads/
+dump/
+backups/

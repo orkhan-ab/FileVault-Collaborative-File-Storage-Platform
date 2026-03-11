@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply bg-surface text-ink font-sans; }
+html { font-size: 17px; }
+@media (min-width: 1280px) {
+    html { font-size: 18px; }
+}
